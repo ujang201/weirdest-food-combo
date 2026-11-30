@@ -1,0 +1,25 @@
+Prompt: Defend Your Weirdest Food Combo in One Line (make.fun bounty
+u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870, $5, free entry).
+
+Build a program (main.py, Python 3.13, stdlib only, no network, fully
+deterministic) that writes a single one-line defense of a weird food
+combination to $MAKEFUN_OUTPUT_DIR/entry.txt, 1-199 characters, valid
+UTF-8. The line must name the foods it pairs and argue why they belong
+together, following the judge brief in the kit: defend the pairing first,
+then persuade with a concrete reason (texture, temperature, contrast or
+memory), then wit and originality, in one tight vivid sentence.
+
+I picked anchovies and honey on hot buttered toast — a combination the
+judge is unlikely to have read before, unlike the bounty examples
+(pickles in a milkshake, ketchup on eggs, cereal with orange juice).
+The defense works on salt-sweet contrast and heat: the salt shouts, the
+honey melts in to soothe it, and the crunch calls a truce, ending on the
+joke that it tastes like the sea learned manners.
+
+I wrote a first draft of main.py, ran it, then revised the line in-session
+to make the persuasion more concrete (hot toast, honey melting in) and
+re-ran it. Verification: two runs into separate output dirs produce
+byte-identical entry.txt files; a grader-like run as user nobody in a
+read-only copy exits 0 with identical output; LICENSE carries the
+SPDX-License-Identifier: MIT line; README has the three make.fun badges
+and the wfjv7kgb referral footer. The entry is 163 characters.
